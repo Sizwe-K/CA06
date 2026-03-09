@@ -1,9 +1,0 @@
-# Ignore compiled Java files
-*.class
-
-# Ignore BlueJ project files
-*.ctxt
-package.bluej
-
-# Ignoring text files 
-README.TXT
